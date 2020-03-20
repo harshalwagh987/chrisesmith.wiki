@@ -1,5 +1,5 @@
 # How to remove pimple naturally?
-![remove pimple naturally](https://www.bihari.news/tag/how-to-remove-pimples-naturally-and-permanently)
+![remove pimple naturally](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbeautynbridal.com%2Fblog%2Fhow-to-remove-pimple-marks-from-face-fast-at-home%2F&psig=AOvVaw0L65V0mmYdiwwqUYNd11BB&ust=1584819399988000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMivhu3mqegCFQAAAAAdAAAAABAd)
 ## Some helpful and tested tips to remove pimple naturally
 
 Pimples make many peoples' lives difficult. We know, it is frustrating. You want to hide from the people in a dark room, and you want to squeeze your acne, pimple or zit. But don't do it, because if you squeeze the pimple, you will push the bacteria into your skin, so you make more pimples.
